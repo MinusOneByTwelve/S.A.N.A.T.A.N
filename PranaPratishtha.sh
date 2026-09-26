@@ -63,7 +63,7 @@ fi
 
 export DEBIAN_FRONTEND=noninteractive
 sudo apt-get update
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ant attr axel curl expect gedit git ipcalc ipset iptables jq plink p7zip-full parallel putty putty-tools pv rsync s3fs socat sshpass terminator tmux tree ufw wget whois yad net-tools python3-full python3-pip build-essential gcc gdb lzip mysql-client mtr ncdu nmap  tk wireguard-tools ttyd mc   texlive-binaries netbase net-tools markdown retext mailutils plocate libgts-bin lvm2 gettext openjdk-21-jdk ant curl git ipcalc ipset iptables jq mc nano nmap openssl parallel pv socat ssh sshpass ufw wget lsof putty pv rsync putty-tools expect terraform vagrant net-tools ttyd ca-certificates curl gnupg tmux cron mysql-client net-tools libvirt-dev docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin terraform vagrant rename maven inotify-tools acl
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ant attr axel curl expect gedit git ipcalc ipset iptables jq plink p7zip-full parallel putty putty-tools pv rsync s3fs socat sshpass terminator tmux tree ufw wget whois yad net-tools python3-full python3-pip build-essential gcc gdb lzip mysql-client mtr ncdu nmap  tk wireguard-tools ttyd mc   texlive-binaries netbase net-tools markdown retext mailutils plocate libgts-bin lvm2 gettext openjdk-21-jdk ant curl git ipcalc ipset iptables jq mc nano nmap openssl parallel pv socat ssh sshpass ufw wget lsof putty pv rsync putty-tools expect terraform vagrant net-tools ttyd ca-certificates curl gnupg tmux cron mysql-client net-tools libvirt-dev docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin terraform vagrant rename maven inotify-tools acl curl tar gzip zstd openssl rsync open-iscsi
 
 sudo vagrant plugin install vagrant-disksize vagrant-vbguest vagrant-libvirt
 sudo pip3 install mysql-connector-python pycryptodome bcrypt --break-system-packages
@@ -247,4 +247,3 @@ if [ "$PROCEEDTOINSTALL" == "Y" ] ; then
 	echo ""
 	echo "✨ REBOOT & Login As S.A.N.A.T.A.N User"			
 fi
-
