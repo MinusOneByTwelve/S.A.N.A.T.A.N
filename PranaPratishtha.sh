@@ -222,6 +222,7 @@ if [ "$PROCEEDTOINSTALL" == "Y" ] ; then
 	sudo rm -rf /opt/Matsya/Output/Scope/*
 	sudo rm -rf /opt/Matsya/Output/Vision/*
 	sudo rm -rf /opt/Matsya/Output/Terraform/*
+	sudo rm -rf /opt/Matsya/Output/Debug/*
 	sudo rm -rf /opt/Matsya/Output/Logs/KRISHNA/*
 	sudo rm -rf /opt/Matsya/Output/Logs/KURMA/*
 	sudo rm -rf /opt/Matsya/Output/Logs/MATSYA/*
@@ -247,3 +248,4 @@ if [ "$PROCEEDTOINSTALL" == "Y" ] ; then
 	echo ""
 	echo "✨ REBOOT & Login As S.A.N.A.T.A.N User"			
 fi
+
